@@ -89,6 +89,8 @@ In any modern browser. Nothing to download.
   profile, follow and safety
 - [Part 7](https://shrek696.github.io/DuckExplains-7/): HTML, CSS, JavaScript,
   frontend or backend and databases
+- [Part 8](https://shrek696.github.io/DuckExplains-8/): prompt, model, token,
+  agent and why AI makes things up
 
 ---
 
